@@ -1,0 +1,801 @@
+/* ----------------------- ABOUT PAGE --------------------- */
+
+/* -------------- Header Section -----------------*/
+
+.about-us-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.about-us-section-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.about-us-section-info h1 {
+    text-align: center;
+}
+
+.about-us-section-image img {
+    border-radius: 5px;
+}
+
+/* -------------- Values Section -----------------*/
+
+
+.about-us-values {
+    background-color: #f1f1f1;
+}
+
+.about-values {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.about-values h2 {
+    text-align: center;
+    padding-bottom: 2rem;
+}
+
+.about-values-row {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.about-values-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+}
+
+.about-values-icon {
+    background-color: #1E1E1E;
+    border-radius: 50%;
+    padding: 0.8rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-values-card svg {
+    width: 40px;
+    height: 40px;
+    color: #d0043c;
+}
+
+/* -------------- Our Journey Section -----------------*/
+
+.our-journey-section {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+    text-align: center;
+    background-color: #1E1E1E;
+}
+
+.our-journey-section h2 {
+    color: white;
+}
+
+.our-journey {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+}
+
+.journey-item h4 {
+    color: #d0043c;
+    font-size: 1.6rem;
+}
+
+.journey-item p { 
+    color: white;
+    font-weight: 500;
+}
+
+.journey-top-decor,
+.journey-bottom-decor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 1.5rem;
+}
+
+.journey-top-decor-bubble,
+.journey-bottom-decor-bubble {
+    background-color: #d0043c;
+    height: 0.4rem;
+    width: 0.4rem;
+    border-radius: 1rem;
+}
+
+.journey-top-decor-line,
+.journey-bottom-decor-line {
+    background-color:#d0043c;
+    height: 3rem;
+    width: 0.1rem;
+}
+
+.journey-short-decor-line {
+    background-color:#d0043c;
+    height: 2rem;
+    width: 0.1rem;
+    align-items: center;
+}
+
+/* -------------- Why Us Section -----------------*/
+
+.why-us {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.why-us-header {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    text-align: center;
+}
+
+.why-us-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.why-us-list-item {
+    display: flex;
+    flex-direction: row;
+    gap: 0.2rem;
+}
+
+.why-us-list-item svg {
+    height: 22px;
+    width: 22px;
+    color: #d0043c;
+}
+
+
+/* ----------------------- TEAM PAGE --------------------- */
+
+.team-header-section {
+    background-image: 
+        linear-gradient(rgba(30, 30, 30, 0.85), rgba(30, 30, 30, 0.65)),
+        url("https://abugelis.github.io/CorkCityLawGroup/assets/images/team-page-bg.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.team-header h1 {
+    color: white;
+}
+
+.team {
+    display: flex;
+    flex-direction: column;
+}
+
+.team-header {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+}
+
+.team-header-support {
+    font-weight: 500;
+    color: white;
+}
+
+.team-info {
+    text-align: center;
+    padding-bottom: 2rem;
+}
+
+.team-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+    gap: 2rem;
+    padding: 2rem 0;
+}
+
+.team-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    border: 1px solid #C0C0C0;
+    border-radius: 10px;
+
+    box-shadow: 1px 1px 10px #C0C0C0;
+}
+
+.team-card-label {
+    color: #d0043c;
+    font-weight: 500;
+    padding-bottom: 1rem;
+}
+
+.team-inner-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 350px;
+}
+
+.team-card-image img {
+    height: 250px;
+    width: auto;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.card-space {
+    padding: 0 1rem;
+}
+
+.team-card-contacts {
+    display: flex;
+    flex-direction: column;
+    background-color: #1E1E1E;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    padding: 0.5rem 1rem;
+}
+
+.team-card-contacts a {
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.team-card-contacts a:hover {
+    color: #d0043c;
+}
+
+.team-card-contacts-info {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+}
+
+.team-card-contacts-info svg {
+    height: 22px;
+    color: #d0043c;
+}
+
+/* ----------------------- PRACTICE PAGE --------------------- */
+
+.practice-page-header-section {
+    background-image: 
+        linear-gradient(rgba(30, 30, 30, 0.85), rgba(30, 30, 30, 0.65)),
+        url("https://abugelis.github.io/CorkCityLawGroup/assets/images/practice-page-bg.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.practice-page-header h1,
+.contact-page-header h1 {
+    color: white;
+    text-align: center;
+}
+
+.practice-page-header p,
+.contact-page-header p {
+    color: white;
+    text-align: center;
+    padding-top: 1rem;
+    font-weight: 500;
+}
+
+/* ----------------------- CONTACT PAGE --------------------- */
+
+.contact-page-header-section {
+    background-image: 
+        linear-gradient(rgba(30, 30, 30, 0.85), rgba(30, 30, 30, 0.65)),
+        url("https://abugelis.github.io/CorkCityLawGroup/assets/images/contact-page-bg.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.urgent-contact-strip {
+    background-color: #1E1E1E;
+    padding: 1rem;
+}
+
+.urgent-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.urgent-contact h2 {
+    color: white;
+}
+
+.urgent-contact-details {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+}
+
+.urgent-contact-details a {
+    font-size: 1.6rem;
+    text-decoration: underline;
+}
+
+.urgent-contact-details a:hover {
+    text-decoration: none;
+    color: #d0043c;
+}
+
+.urgent-contact-details svg {
+    height: 32px;
+    color: #d0043c;
+}
+
+.what-happens-next-section {
+    background-color: #f1f1f1;
+}
+
+.what-happens-next {
+    display: flex;
+    flex-direction: column;
+}
+
+.what-happens-next-header {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+    padding-bottom: 4rem;
+}
+
+.what-happens-next-header p {
+    font-weight: 500;
+}
+
+.what-happens-next-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.what-happens-next-grid-item {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    text-align: center
+}
+
+.what-happens-next-grid-item svg {
+    height: 40px;
+    width: auto;
+    color: #d0043c;
+}
+
+.what-happens-next-icon {
+    background-color: #1E1E1E;
+    border-radius: 50%;
+    padding: 0.8rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.faq-flex {
+    display: flex;
+    flex-direction: column;
+}
+
+.faq h2 {
+    text-align: center;
+    padding-bottom: 2rem;
+}
+
+.faq-item {
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 1rem;
+}
+
+.faq-question {
+  width: 100%;
+  text-align: left;
+  padding: 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #1E1E1E;
+}
+
+.faq-icon {
+  font-size: 1.2rem;
+  transition: transform 0.3s;
+  color: #d0043c;
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  padding: 0 1rem;
+}
+
+.faq-answer p {
+  margin: 0.5rem 0;
+}
+
+/* ----------------------- SINGLE POST PAGE --------------------- */
+
+.family-law {
+    background-image: 
+        linear-gradient(rgba(30, 30, 30, 0.85), rgba(30, 30, 30, 0.65)),
+        url("https://abugelis.github.io/CorkCityLawGroup/assets/images/family-law.webp");
+
+    background-size: cover;
+    background-position: 50% 25%;
+    background-repeat: no-repeat;
+}
+
+.property-law {
+    background-image: 
+        linear-gradient(rgba(30, 30, 30, 0.85), rgba(30, 30, 30, 0.65)),
+        url("https://abugelis.github.io/CorkCityLawGroup/assets/images/property-law.webp");
+
+    background-size: cover;
+    background-position: 50% 45%;
+    background-repeat: no-repeat;
+}
+
+.employment-law {
+    background-image: 
+        linear-gradient(rgba(30, 30, 30, 0.85), rgba(30, 30, 30, 0.65)),
+        url("https://abugelis.github.io/CorkCityLawGroup/assets/images/employment-law.webp");
+
+    background-size: cover;
+    background-position: 50% 65%;
+    background-repeat: no-repeat;
+}
+
+.personal-injury {
+    background-image: 
+        linear-gradient(rgba(30, 30, 30, 0.85), rgba(30, 30, 30, 0.65)),
+        url("https://abugelis.github.io/CorkCityLawGroup/assets/images/personal-injury.webp");
+
+    background-size: cover;
+    background-position: 50% 65%;
+    background-repeat: no-repeat;
+}
+
+.commercial-law {
+    background-image: 
+        linear-gradient(rgba(30, 30, 30, 0.85), rgba(30, 30, 30, 0.65)),
+        url("https://abugelis.github.io/CorkCityLawGroup/assets/images/commercial-law.webp");
+
+    background-size: cover;
+    background-position: 50% 75%;
+    background-repeat: no-repeat;
+}
+
+.corporate-law {
+    background-image: 
+        linear-gradient(rgba(30, 30, 30, 0.85), rgba(30, 30, 30, 0.65)),
+        url("https://abugelis.github.io/CorkCityLawGroup/assets/images/corporate-law.webp");
+
+    background-size: cover;
+    background-position: 50% 48%;
+    background-repeat: no-repeat;
+}
+
+.single-post-intro-section {
+    background-color: #f1f1f1;
+}
+
+.single-post-header {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.single-post-header h1,
+.single-post-header p {
+    color: white;
+}
+
+.single-post-header p {
+    font-weight: 500;
+}
+
+.single-post-intro-section {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.single-post-intro-list-label {
+    font-weight: 500;
+}
+
+.single-post-intro-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.intro-list > li{
+    list-style: disc;
+    font-family: "Inter";
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+.intro-list {
+    padding-left: 2rem;
+}
+
+.post-article {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.post-navigation-section {
+    background-color: #1E1E1E;
+    padding: 1rem;
+}
+
+.post-navigation {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.post-navigation p {
+    color: white;
+    font-weight: 500;
+}
+
+.post-navigation a {
+    font-size: 1.2rem;
+}
+
+.light-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.light-navigation a {
+    transition: text-decoration 0.3s ease, color 0.3s ease;
+}
+
+.light-navigation a:hover {
+    color: #006666;
+    text-decoration: underline;
+}
+
+.light-navigation h3 {
+    padding-bottom: 1rem;
+}
+
+
+
+/* ----------------- EDGE CASE: small mobile screens ----------------- */
+
+@media (max-width: 400px) { 
+
+}
+
+/* ---------------------------- TABLET ------------------------------- */
+
+@media (min-width: 768px) {
+    
+    .about-values-row {
+        flex-direction: row;
+    }
+
+    .why-us {
+        flex-direction: row;
+    }
+
+    .why-us-header {
+        flex: 1;
+    }
+
+    .why-us-list {
+        flex: 1;
+    }
+
+    .team-inner-card {
+        flex-direction: row;
+        max-width: 700px;
+    }
+
+    .team-card-image img {
+        height: 240px;
+        width: 800px;
+        border-top-right-radius: 0;
+    }
+
+    .team-card-contacts {
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+    }
+
+    .team-card {
+        gap: 0;
+    }
+
+    .card-space {
+        padding: 1rem;
+    }
+
+    .what-happens-next-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .single-post-intro-section {
+        display: flex;
+        flex-direction: row;
+        gap: 4rem;
+    }
+
+    .single-post-intro-para {
+        flex: 1;
+    }
+
+    .single-post-intro-list {
+        flex: 1;
+    }
+
+}
+
+/* ---------------------------- LAPTOP ------------------------------- */
+
+@media (min-width: 1024px) {
+
+    .team-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: flex-start;
+    }
+
+    .team-inner-card {
+        flex-direction: column;
+    }
+
+    .team-card-image img {
+        border-top-right-radius: 10px;
+    }
+
+    .team-card-contacts {
+        display: flex;
+        flex-direction: column;
+        gap: 0.2rem;
+    }
+
+    .faq {
+        display: flex;
+        flex-direction: row;
+        gap: 10rem;
+    }
+    
+    .single-post-intro-section {
+        gap: 12rem;
+    }
+
+    .post-navigation a {
+        font-size: 1.3rem;
+    }
+    
+}
+
+/* ---------------------------- DESKTOP ------------------------------- */
+
+@media (min-width: 1440px) {
+
+    .about-us-content {
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+    }
+
+    .about-us-section-info {
+        flex: 1;
+    }
+
+    .about-us-section-image {
+        flex: 1;
+    }
+
+    .team-card-image img {
+        height: 320px;
+    }
+
+    .what-happens-next-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .faq {
+        gap: 20rem;
+    }
+
+    .team-card-contacts {
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+    }
+
+    .single-post-intro-section {
+        gap: 20rem;
+    }
+
+}
+
+/* ---------------------------- WIDE DESKTOP ------------------------------- */
+
+@media (min-width: 1920px) { 
+
+    .why-us-header {
+        padding-left: 6rem;
+    }
+
+    .team-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-inner-card {
+        flex-direction: row;
+    }
+
+    .team-card-image img {
+        height: 300px;
+        width: 1200px;
+        border-top-right-radius: 0;
+    }
+
+    .faq {
+        gap: 35rem;
+    }
+
+    .single-post-intro-section {
+        gap: 30rem;
+    }
+}

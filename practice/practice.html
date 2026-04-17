@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+        <meta name="description" content="A responsive law firm website built with modern HTML, CSS, and JavaScript, featuring a structured layout, accessible navigation, and clean design.">
+        <!-- Open Graph / Social Preview -->
+        <meta property="og:title" content="Cork City Law">
+        <meta property="og:description" content="A responsive law firm website built with modern HTML, CSS, and JavaScript, featuring a structured layout, accessible navigation, and clean design.">
+        <meta property="og:image" content="https://abugelis.github.io/Warner-SpencerLawFirm/assets/logos/logo.png">
+        <meta property="og:url" content="https://abugelis.github.io/CorkCityLawGroup/practice/">
+        <meta property="og:type" content="website">
+
+        <link rel="icon" type="image/x-icon" href="../assets/logos/corkLawLogo.ico">
+        
+        <title>Hammond Good LLP | Our Practices</title>
+        
+        <script src="../js/main.js" defer></script>
+        <link rel="stylesheet" href="../styles/base.css">
+        <link rel="stylesheet" href="../styles/pages.css">
+        <link rel="stylesheet" href="../styles/home.css">
+        
+    </head>
+
+    <body>
+         <!-- Header -->
+        <header class="site-header">
+            <div class="nav-overlay"></div>
+            <div class="container header-inner">
+
+                <!-- Logo -->
+                <a href="../index.html" class="logo">
+                    <img src="/assets/logos/HGS.png" alt="Cork City Law Logo">
+                </a>
+
+                <!-- Navigation -->
+                <nav class="nav" id="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="../index.html" class="nav-link">Home</a></li>
+                        <li><a href="../about/about.html" class="nav-link">About</a></li>
+                        <li><a href="../team/team.html" class="nav-link">Team</a></li>
+                        <li class="has-submenu">
+                            <div class="nav-item-with-toggle">
+                                <a href="../practice/practice.html" class="nav-link">Practice</a>
+                                <button class="submenu-toggle" aria-expanded="false">+</button>
+                            </div>
+
+                            <ul class="sub-nav-list">
+                                <li><a href="../practice/commercial-law.html" class="sub-nav-link first-link">Commercial Law</a></li>
+                                <li><a href="../practice/corporate-law.html" class="sub-nav-link">Corporate Law</a></li>
+                                <li><a href="../practice/employment-law.html" class="sub-nav-link">Employment Law</a></li>
+                                <li><a href="../practice/family-law.html" class="sub-nav-link">Family Law</a></li>
+                                <li><a href="../practice/personal-injury.html" class="sub-nav-link">Personal Injury</a></li>
+                                <li><a href="../practice/property-law.html" class="sub-nav-link">Property Law</a></li>
+                            </ul>
+                        </li>    
+                        <li><a href="../contact/contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Mobile Toggle -->
+                <button 
+                    class="nav-toggle"
+                    aria-label="Toggle Menu"
+                    aria-expanded="false"
+                    aria-controls="main-nav">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" 
+                        viewBox="0 0 24 24" 
+                        fill="none" 
+                        stroke="currentColor" 
+                        stroke-width="2" 
+                        stroke-linecap="round" 
+                        stroke-linejoin="round">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+
+            </div>
+        </header>
+
+        <main>
+            <!-- Practice page header -->
+            <section class="container practice-page-header-section">
+                <div class="practice-page-header">
+                    <h1>Our Legal Practices</h1>
+                    <p>Comprehensive, client-focused legal services across all major areas of law.</p>
+                </div>
+            </section>
+            <!-- Practice cards -->
+            <section class="container practice-section">
+                <div class="practice ">
+                    <h2 class="fade-in">Trusted Legal Counsel Across Key Areas</h2>
+                    <div class="practice-section-content">
+                        <div class="practice-card fade-in">
+                            <img src="../assets/images/family-law.webp" alt="Family Law">
+                            <div class="practice-card-info">
+                                <h3>Family Law</h3>
+                                <p>
+                                    We provide compassionate and discreet legal guidance across all areas of family law, including separation and divorce, child custody 
+                                    arrangements, maintenance, and related agreements. Our team offers clear, practical advice to help clients navigate sensitive matters 
+                                    with confidence while working toward fair and constructive outcomes.
+                                </p>
+                                <a class="btn" href="../practice/family-law.html">Read More &#8594</a>
+                            </div>
+                        </div>
+
+                        <div class="practice-card fade-in">
+                            <img src="../assets/images/property-law.webp" alt="Property Law">
+                            <div class="practice-card-info">
+                                <h3>Property Law</h3>
+                                <p>
+                                    We provide expert guidance on residential and commercial property transactions, including conveyancing, leases, and property disputes. 
+                                    Our team ensures every stage of the process is handled efficiently and transparently, protecting your interests and delivering peace of mind.
+                                </p>
+                                <a class="btn" href="../practice/property-law.html">Read More &#8594</a>
+                            </div>
+                        </div>
+
+                        <div class="practice-card fade-in">
+                            <img src="../assets/images/corporate-law.webp" alt="Corporate Law">
+                            <div class="practice-card-info">
+                                <h3>Corporate Law</h3>
+                                <p>
+                                    Our corporate law services support businesses at every stage of their development, from formation and governance to restructuring and compliance. 
+                                    We deliver strategic, commercially focused advice designed to help your organisation grow with confidence.
+                                </p>
+                                <a class="btn" href="../practice/corporate-law.html">Read More &#8594</a>
+                            </div>
+                        </div>
+
+                        <div class="practice-card fade-in">
+                            <img src="../assets/images/employment-law.webp" alt="Employment Law">
+                            <div class="practice-card-info">
+                                <h3>Employment Law</h3>
+                                <p>
+                                    We advise both employers and employees on a wide range of workplace matters, including contracts, disputes, disciplinary procedures, and redundancy. 
+                                    Our approach is practical and solution-driven, helping clients navigate complex employment issues with clarity and fairness.
+                                </p>
+                                <a class="btn" href="../practice/employment-law.html">Read More &#8594</a>
+                            </div>
+                        </div>
+
+                        <div class="practice-card fade-in">
+                            <img src="../assets/images/commercial-law.webp" alt="Commercial Law">
+                            <div class="practice-card-info">
+                                <h3>Commercial Law</h3>
+                                <p>
+                                    We assist businesses with contracts, negotiations, regulatory matters, and commercial disputes. By combining legal expertise with commercial insight, 
+                                    we help our clients manage risk and seize opportunities in an evolving business landscape.
+                                </p>
+                                <a class="btn" href="../practice/commercial-law.html">Read More &#8594</a>
+                            </div>
+                        </div>
+
+                        <div class="practice-card fade-in">
+                            <img src="../assets/images/personal-injury.webp" alt="Personal Injury">
+                            <div class="practice-card-info">
+                                <h3>Personal Injury</h3>
+                                <p>
+                                    We represent clients in personal injury claims arising from accidents, workplace incidents, and negligence. With a compassionate and thorough approach, 
+                                    we work diligently to secure fair compensation while guiding you through every step of the legal process.
+                                </p>
+                                <a class="btn" href="../practice/personal-injury.html">Read More &#8594</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Final CTA-->
+            <section class="container final-cta-section">
+                <div class="final-cta fade-in">
+                    <h2>Here to Help When You Need Us</h2>
+                    <p>
+                        Legal matters can be complex and stressful, but you don’t have to face them alone. Our team at Hammond Good LLP is ready to listen, advise, and 
+                        guide you every step of the way. Contact us now for friendly, professional support.
+                    </p>
+                    <a class="btn btn-main" href="../contact/contact.html">book an appointment</a>
+                </div>
+            </section>
+            <!-- Testimonials-->
+            <section class="container testimonials-section">
+                <div class="testimonials-section fade-in">
+                    <h2>What Our Clients Say</h2>
+                    <div class="testimonials">
+                        <div class="testimonial-card">
+                            <p>
+                                <i>“Hammond Good LLP guided me through a difficult family matter with compassion and clarity. I always felt supported and informed, and they achieved a fair outcome. 
+                                I couldn’t have asked for a better team.”</i>
+                            </p>
+                            <p class="testimonials-signature">— Siobhan M., Cork</p>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <p>
+                                <i>“Our company relied on Hammond Good LLP for a complex business transaction. Their attention to detail and practical advice made the process smooth and stress-free. 
+                                Highly professional and approachable.”</i>
+                            </p>
+                            <p class="testimonials-signature">— Liam O., Cork</p>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <p>
+                                <i>“Buying our first home was overwhelming, but the team at Hammond Good LLP handled everything efficiently and patiently. Their guidance made all the difference, and 
+                                we felt confident every step of the way.”</i>
+                            </p>
+                            <p class="testimonials-signature">— Aoife K., Cork</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="container footer fade-in">
+            <div class="main-footer">
+                <div class="footer-branding">
+                    <img src="/assets/logos/HGS.png" alt="Site Logo">
+                    <p>Delivering reliable legal expertise across Cork, Hammond Good LLP is committed to protecting your interests with clarity and professionalism.</p>
+                </div>
+                <div class="footer-services">
+                    <h4>Services</h4>
+                    <div>
+                        <ul class="footer-service-list">
+                            <li class="footer-service-item"><a href="../practice/family-law.html">Family Law</a></li>
+                            <li class="footer-service-item"><a href="../practice/property-law.html">Property Law</a></li>
+                            <li class="footer-service-item"><a href="../practice/corporate-law.html">Corporate Law</a></li>
+                            <li class="footer-service-item"><a href="../practice/employment-law.html">Employment Law</a></li>
+                            <li class="footer-service-item"><a href="../practice/personal-injury.html">Personal Injury</a></li>
+                            <li class="footer-service-item"><a href="../practice/commercial-law.html">Commercial Law</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-quick-links">
+                    <h4>Quick Links</h4>
+                    <div>
+                        <ul class="footer-quick-links-list">
+                            <li class="footer-service-item"><a href="../index.html">Home</a></li>
+                            <li class="footer-service-item"><a href="../about/about.html">About</a></li>
+                            <li class="footer-service-item"><a href="../team/team.html">Team</a></li>
+                            <li class="footer-service-item"><a href="../practice/practice.html">Practice</a></li>
+                            <li class="footer-service-item"><a href="../contact/contact.html">Contact</a></li>
+                            <li class="footer-service-item"><a href="#">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-signature">
+                <p><a href="https://eg-webdev.com">EG Web Dev</a> | <i>© 2026 All Rights Reserverd</i></p>
+            </div>
+        </footer>
+    </body>
+</html>
