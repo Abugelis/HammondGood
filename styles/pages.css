@@ -176,6 +176,7 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    height: 40svh;
 }
 
 .team-header h1 {
@@ -288,6 +289,7 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    height: 40svh;
 }
 
 .practice-page-header h1,
@@ -314,6 +316,7 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    height: 40svh;
 }
 
 .urgent-contact-strip {
@@ -462,6 +465,7 @@
     background-size: cover;
     background-position: 50% 25%;
     background-repeat: no-repeat;
+    height: 40svh;
 }
 
 .property-law {
@@ -472,6 +476,7 @@
     background-size: cover;
     background-position: 50% 45%;
     background-repeat: no-repeat;
+    height: 40svh;
 }
 
 .employment-law {
@@ -482,6 +487,7 @@
     background-size: cover;
     background-position: 50% 65%;
     background-repeat: no-repeat;
+    height: 40svh;
 }
 
 .personal-injury {
@@ -492,6 +498,7 @@
     background-size: cover;
     background-position: 50% 65%;
     background-repeat: no-repeat;
+    height: 40svh;
 }
 
 .commercial-law {
@@ -502,6 +509,7 @@
     background-size: cover;
     background-position: 50% 75%;
     background-repeat: no-repeat;
+    height: 40svh;
 }
 
 .corporate-law {
@@ -512,6 +520,7 @@
     background-size: cover;
     background-position: 50% 48%;
     background-repeat: no-repeat;
+    height: 40svh;
 }
 
 .single-post-intro-section {
